@@ -1,0 +1,15 @@
+{
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Camiseta",
+      "precio": 50,
+      "categoriaId": 1,
+      "imagen": "https://via.placeholder.com/100"
+    }
+  ],
+  "categorias": [
+    { "id": 1, "nombre": "Ropa" },
+    { "id": 2, "nombre": "Electrónica" }
+  ]
+}
